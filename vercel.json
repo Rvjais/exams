@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/SSC_Static_GK_High_Yield_Bank_2026.html"
+    }
+  ]
+}
